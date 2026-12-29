@@ -2,6 +2,11 @@
 
 A portable database workbench for VS Code. Browse your databases, run queries, and keep your **connections + saved queries** in a Git repo *you* own, so they follow you across machines, environments, and jobs. Passwords stay in the OS keychain, never synced, never in Git.
 
+<p align="center">
+  <a href="docs/demo/florin-demo.mp4"><img alt="Adding a Postgres connection in VS Code, browsing tables, then running and saving a query" src="docs/demo/florin-preview.webp" width="800"></a><br>
+  <sub>Connect to a Postgres database, browse its tables, run a query and save it. Sample data. <a href="docs/demo/florin-demo.mp4">Watch the full video</a>.</sub>
+</p>
+
 ## Install (one command)
 
 ```bash
