@@ -127,7 +127,7 @@ async function configureVault(
     const repo = await vscode.window.showInputBox({
       title: 'Clone GitHub Repo',
       prompt: 'owner/repo or a full clone URL',
-      placeHolder: '75asu/fieldnotes',
+      placeHolder: 'owner/repo',
       ignoreFocusOut: true,
     });
     if (!repo) {
