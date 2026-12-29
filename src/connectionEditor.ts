@@ -271,7 +271,7 @@ export class ConnectionEditor {
     <div class="row">
       <div class="field host">
         <label for="host">Host</label>
-        <input type="text" id="host" placeholder="10.207.0.3" />
+        <input type="text" id="host" placeholder="localhost" />
       </div>
       <div class="field port">
         <label for="port">Port</label>
@@ -280,7 +280,7 @@ export class ConnectionEditor {
     </div>
     <div class="field">
       <label for="database" id="dbLabel">Database</label>
-      <input type="text" id="database" placeholder="fravity-app-dev" />
+      <input type="text" id="database" placeholder="my_database" />
     </div>
     <div class="field">
       <label for="user" id="userLabel">User</label>
@@ -320,7 +320,7 @@ export class ConnectionEditor {
   function applyDriver(driver, keepPort) {
     const redis = isRedis(driver);
     $('dbLabel').textContent = redis ? 'DB index' : 'Database';
-    F.database.placeholder = redis ? '0' : 'fravity-app-dev';
+    F.database.placeholder = redis ? '0' : 'my_database';
     $('userLabel').textContent = redis ? 'User (optional)' : 'User';
     F.user.placeholder = redis ? 'default (leave blank)' : 'postgres';
     if (!keepPort) {
