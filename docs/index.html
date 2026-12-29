@@ -158,6 +158,11 @@
     }
     .h-sub { font-size: 12.5px; color: var(--ink2); margin-bottom: 20px; }
 
+    /* ── demo ── */
+    .demo { margin: 32px 0 0; }
+    .demo video { display: block; width: 100%; height: auto; aspect-ratio: 8 / 5; border: 1px solid var(--rule); background: #1f1f1f; }
+    .demo figcaption { margin-top: 10px; font-size: 13px; line-height: 1.6; color: var(--ink2); }
+
     /* ── guarantees / features ── */
     .grid {
       display: grid;
@@ -243,6 +248,11 @@
         <div class="serial-note">Add a connection by pasting the URL. Everything but the password rides a Git vault you own; clone it on a new machine, re-enter one password, and your whole workbench is back.</div>
       </div>
     </div>
+
+    <figure class="demo">
+      <video controls muted playsinline preload="none" width="1280" height="800" poster="demo/florin-demo.webp" src="demo/florin-demo.mp4" aria-label="florin demo, no sound. Connect to a Postgres database, browse its tables, run a query and save it. Sample data."></video>
+      <figcaption>Connect to a Postgres database, browse its tables, run a query and save it. Sample data.</figcaption>
+    </figure>
 
     <!-- guarantees / features -->
     <h2 class="h">What it carries</h2>
