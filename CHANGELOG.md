@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.1](https://github.com/75asu/florin/compare/v0.5.0...v0.5.1) (2026-12-29)
+
+
+### Bug Fixes
+
+* use neutral examples in the connection form ([664e2f3](https://github.com/75asu/florin/commit/664e2f30c333c40be283e59477ed27fd7c045ba5))
+
 ## [0.5.0](https://github.com/75asu/florin/compare/v0.4.0...v0.5.0) (2026-07-09)
 
 
